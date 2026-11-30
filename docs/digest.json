@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-11-29T14:29:16+01:00",
+  "generated_at": "2026-11-30T16:36:04+01:00",
   "items": [
+    {
+      "id": "d7afefe984db6b35",
+      "title": "AI in QA - Issue #38",
+      "url": "https://aiinqa.com/ai-in-qa-issue-38",
+      "source": "AI in QA",
+      "excerpt": "Last week Keeper's CEO claimed Claude sabotaged their matching model. Reading the full timeline tells a different story: vibe coding without tests, code review, or system checks. Here are four QA red flags that would have caught it, and why you still own what ships when an…",
+      "published_at": "2026-11-30T11:30:00+00:00",
+      "added_at": "2026-11-30T16:36:04+01:00"
+    },
+    {
+      "id": "6a3da771546aebbc",
+      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+      "url": "https://arxiv.org/abs/2611.35800v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures…",
+      "published_at": "2026-11-26T09:21:43+00:00",
+      "added_at": "2026-11-30T16:36:04+01:00"
+    },
+    {
+      "id": "3db0b90df3b3b838",
+      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "url": "https://arxiv.org/abs/2611.35635v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This…",
+      "published_at": "2026-11-26T06:46:40+00:00",
+      "added_at": "2026-11-30T16:36:04+01:00"
+    },
     {
       "id": "0e81e6017835a188",
       "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
@@ -72,15 +99,6 @@
       "excerpt": "Coding assistants built on Large Language Models (LLMs) have become a staple of modern software development, increasingly trusted to execute workflows and modernize code end-to-end. Much of this trust rests on passing tests, which are often written by the coding agents…",
       "published_at": "2026-11-16T19:16:19+00:00",
       "added_at": "2026-11-18T14:10:05+01:00"
-    },
-    {
-      "id": "8391db3830f58f98",
-      "title": "Issue #335",
-      "url": "https://softwaretestingweekly.com/issues/335",
-      "source": "Software Testing Weekly",
-      "excerpt": "Comment Welcome to the 335th issue! More testers and engineers now build agentic QA harnesses. Naturally, this raises the question of whether AI can really replace us. For example, Dejan Menges described his approach: The QA engineer on my laptop works nights . Since he got…",
-      "published_at": "2026-11-15T17:41:55+00:00",
-      "added_at": "2026-11-16T13:51:18+01:00"
     }
   ]
 }
