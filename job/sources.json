@@ -96,16 +96,6 @@
       "url": "https://export.arxiv.org/api/query?search_query=cat:cs.SE+AND+abs:LLM+AND+(abs:testing+OR+abs:%22test+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=40"
     },
     {
-      "name": "r/QualityAssurance",
-      "group": "C",
-      "url": "https://www.reddit.com/r/QualityAssurance/top/.rss?t=day"
-    },
-    {
-      "name": "r/softwaretesting",
-      "group": "C",
-      "url": "https://www.reddit.com/r/softwaretesting/top/.rss?t=day"
-    },
-    {
       "name": "Anthropic Engineering",
       "group": "B",
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml"
