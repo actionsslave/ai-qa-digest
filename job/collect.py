@@ -12,6 +12,10 @@ from common import normalize_url, item_id, excerpt, clean_text
 UA = "Mozilla/5.0 (compatible; ai-qa-digest/1.0; personal feed reader)"
 # Some hosts (e.g. Substack) answer 403 to datacenter IPs with a bot-like UA; retry once with a browser-like UA.
 UA_BROWSER = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+# Effective lower bound for published_at is `since - LOOKBACK_DAYS`. arXiv items often show up in the feed a day or more
+# after their published date (and weekends add a gap), so an item older than the last run can still be new to us.
+# Known URLs are still dropped via --known; rejected items are therefore re-judged for up to 4 days, which is intended.
+LOOKBACK_DAYS = 4
 NS = {"a": "http://www.w3.org/2005/Atom", "c": "http://purl.org/rss/1.0/modules/content/",
       "dc": "http://purl.org/dc/elements/1.1/"}
 
@@ -131,16 +135,17 @@ def main():
     ap.add_argument("--sources", default=str(Path(__file__).with_name("sources.json")))
     a = ap.parse_args()
     since = parse_date(a.since)
+    cutoff = since - timedelta(days=LOOKBACK_DAYS)
     known = set()
     if a.known and Path(a.known).exists():
         known = {i["id"] for i in json.loads(Path(a.known).read_text()).get("items", [])}
     report, cands, seen = [], [], set()
     for s in json.loads(Path(a.sources).read_text())["sources"]:
         try:
-            items, route = get_items(s, since)
+            items, route = get_items(s, cutoff)
             n_new = 0
             for it in items:
-                if not it["url"] or not it["date"] or it["date"] < since: continue
+                if not it["url"] or not it["date"] or it["date"] < cutoff: continue
                 iid = item_id(it["url"])
                 if iid in known or iid in seen: continue
                 seen.add(iid); n_new += 1

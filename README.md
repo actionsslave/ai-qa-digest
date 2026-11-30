@@ -17,6 +17,7 @@ Pages URL: `https://actionsslave.github.io/ai-qa-digest/digest.json`
 
 1. `python3 job/collect.py --since <ISO time of the last run> --known docs/digest.json --out candidates.json`
    reads every feed in `job/sources.json` and writes the new entries as candidates (first run: last 7 days).
+   Candidates are items from the last 4 days before the last run that are not yet in the digest (arXiv entries often show up late in the feed).
 2. The selection is a judgement call, made against the goal ("AI for software testing" and "testing AI systems").
    Hard filter: prefer practitioner reports and primary sources (release notes with real changes, papers);
    drop listicles, SEO guides, pure marketing and paywalled content; keep only the best of duplicates.
