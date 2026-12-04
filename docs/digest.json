@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-03T08:02:38+01:00",
+  "generated_at": "2026-12-04T06:18:17+01:00",
   "items": [
+    {
+      "id": "bc7c8cfd6265a8cd",
+      "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+      "url": "https://arxiv.org/abs/2612.05991v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken…",
+      "published_at": "2026-12-03T16:08:31+00:00",
+      "added_at": "2026-12-04T06:18:17+01:00"
+    },
+    {
+      "id": "d2ef3e6a4aab3ca8",
+      "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+      "url": "https://testguild.com/podcast/a614-imran",
+      "source": "TestGuild",
+      "excerpt": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
+      "published_at": "2026-12-01T15:07:15+00:00",
+      "added_at": "2026-12-04T06:18:17+01:00"
+    },
+    {
+      "id": "4980619630368819",
+      "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "url": "https://arxiv.org/abs/2612.02507v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Benchmarks for autonomous research agents measure whether agents find improvements. They rarely check whether agents credit ineffective code changes for gains due to variation across runs. We test how often large language models (LLMs) acting as research agents make this error…",
+      "published_at": "2026-11-30T18:32:10+00:00",
+      "added_at": "2026-12-04T06:18:17+01:00"
+    },
     {
       "id": "e836a57571a636eb",
       "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
@@ -108,15 +135,6 @@
       "excerpt": "Some critiques and suggestions based on a teardown of 12 benchmarks.",
       "published_at": "2026-11-22T00:00:00+00:00",
       "added_at": "2026-11-23T08:01:56+01:00"
-    },
-    {
-      "id": "cfd25bbf053bae31",
-      "title": "v0.0.86",
-      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86",
-      "source": "Playwright MCP Releases",
-      "excerpt": "Highlights 🗂️ Resume extension tab groups — the connection page now lets you select a whole tab group or several individual tabs, rather than one tab at a time. When a client disconnects, its group stays open and turns gray; select that group on the next connection to…",
-      "published_at": "2026-11-18T18:50:38+00:00",
-      "added_at": "2026-11-19T14:21:15+01:00"
     }
   ]
 }
