@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-06T14:37:15+01:00",
+  "generated_at": "2026-12-07T16:33:02+01:00",
   "items": [
+    {
+      "id": "e97f5a919e21b28d",
+      "title": "AI in QA - Issue #39",
+      "url": "https://aiinqa.com/ai-in-qa-issue-39",
+      "source": "AI in QA",
+      "excerpt": "Ray Myers' Show-Me Method puts agentic adoption on a line: less agentic to 100% agentic. Risk pulls you left, speed pulls you right. You don't pick one setting for the whole org. Four factors tell you what a bad release will cost. And wherever you sit on that line, testing…",
+      "published_at": "2026-12-07T11:30:00+00:00",
+      "added_at": "2026-12-07T16:33:02+01:00"
+    },
     {
       "id": "a538ec5e3dc29bb1",
       "title": "“I know better than you”: Evaluating silent instruction overrides",
@@ -144,15 +153,6 @@
       "excerpt": "Reinforcement learning (RL) trains coding agents on software tasks whose hidden tests decide the reward, yet task collections check these tests only against the reference fix. We ask what makes a task good training data, focusing on the correctness of its reward labels. We…",
       "published_at": "2026-11-23T07:45:13+00:00",
       "added_at": "2026-11-24T08:01:56+01:00"
-    },
-    {
-      "id": "0ada1934a0788fbd",
-      "title": "How Public Evals Work, Where They Break, and What Should Change",
-      "url": "https://eugeneyan.com/writing/public-evals",
-      "source": "Eugene Yan",
-      "excerpt": "Some critiques and suggestions based on a teardown of 12 benchmarks.",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "added_at": "2026-11-23T08:01:56+01:00"
     }
   ]
 }
