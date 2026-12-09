@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-08T08:04:38+01:00",
+  "generated_at": "2026-12-09T18:59:14+01:00",
   "items": [
+    {
+      "id": "5cdc71f4f074817d",
+      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+      "url": "https://arxiv.org/abs/2612.11350v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown…",
+      "published_at": "2026-12-07T15:54:42+00:00",
+      "added_at": "2026-12-09T18:59:14+01:00"
+    },
+    {
+      "id": "f0b8f0af485d2f45",
+      "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
+      "url": "https://arxiv.org/abs/2612.08485v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untested constant. This is a cost-and-trust study…",
+      "published_at": "2026-12-05T02:07:36+00:00",
+      "added_at": "2026-12-09T18:59:14+01:00"
+    },
     {
       "id": "e97f5a919e21b28d",
       "title": "AI in QA - Issue #39",
