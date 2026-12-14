@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-13T20:11:39+01:00",
+  "generated_at": "2026-12-14T22:01:13+01:00",
   "items": [
+    {
+      "id": "2574fb842eff5a8e",
+      "title": "AI in QA - Issue #40",
+      "url": "https://aiinqa.com/ai-in-qa-issue-40",
+      "source": "AI in QA",
+      "excerpt": "Scripted tests vs AI exploration: Sławomir Radzymiński planted 52 bugs in one app. An 855-test Playwright suite found 22, an AI agent found 20, and only 10 overlapped. Together they found 32. Butch's Take on why you want both, and why knowing your product makes the agent's…",
+      "published_at": "2026-12-14T11:30:00+00:00",
+      "added_at": "2026-12-14T22:01:13+01:00"
+    },
+    {
+      "id": "9aa7ecb1a1afd25e",
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "url": "https://eugeneyan.com/speaking/neurips-2026",
+      "source": "Eugene Yan",
+      "excerpt": "The nuance behind an aggregated eval score, and where evals go next.",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "added_at": "2026-12-14T22:01:13+01:00"
+    },
     {
       "id": "5a6683f3fc9bea5e",
       "title": "The Shelf Life of LLM Findings",
@@ -153,33 +171,6 @@
       "excerpt": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded…",
       "published_at": "2026-11-29T10:19:36+00:00",
       "added_at": "2026-12-01T09:39:31+01:00"
-    },
-    {
-      "id": "d7afefe984db6b35",
-      "title": "AI in QA - Issue #38",
-      "url": "https://aiinqa.com/ai-in-qa-issue-38",
-      "source": "AI in QA",
-      "excerpt": "Last week Keeper's CEO claimed Claude sabotaged their matching model. Reading the full timeline tells a different story: vibe coding without tests, code review, or system checks. Here are four QA red flags that would have caught it, and why you still own what ships when an…",
-      "published_at": "2026-11-30T11:30:00+00:00",
-      "added_at": "2026-11-30T16:36:04+01:00"
-    },
-    {
-      "id": "6a3da771546aebbc",
-      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
-      "url": "https://arxiv.org/abs/2611.35800v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures…",
-      "published_at": "2026-11-26T09:21:43+00:00",
-      "added_at": "2026-11-30T16:36:04+01:00"
-    },
-    {
-      "id": "3db0b90df3b3b838",
-      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
-      "url": "https://arxiv.org/abs/2611.35635v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This…",
-      "published_at": "2026-11-26T06:46:40+00:00",
-      "added_at": "2026-11-30T16:36:04+01:00"
     }
   ]
 }
