@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-14T22:01:13+01:00",
+  "generated_at": "2026-12-16T16:27:35+01:00",
   "items": [
+    {
+      "id": "509eb35d8a6ec027",
+      "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
+      "url": "https://arxiv.org/abs/2612.22161v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Acceptance testing checks whether software behaves as its stakeholders intended and, like any testing, needs an oracle: a trustworthy reference for correct behaviour. For acceptance testing, this oracle is the requirements and design, not the implementation, because the…",
+      "published_at": "2026-12-14T12:51:29+00:00",
+      "added_at": "2026-12-16T16:27:35+01:00"
+    },
+    {
+      "id": "7a8babb7e0bff457",
+      "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
+      "url": "https://arxiv.org/abs/2612.21269v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Reference-free large language model (LLM) judges assess code correctness without execution, test suites, or reference implementations. However, their reliance on interpreting candidate programs makes them susceptible to overlooking subtle functional defects. Inspired by…",
+      "published_at": "2026-12-14T00:26:39+00:00",
+      "added_at": "2026-12-16T16:27:35+01:00"
+    },
+    {
+      "id": "d2bfa6853b99c2df",
+      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+      "url": "https://arxiv.org/abs/2612.19864v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its…",
+      "published_at": "2026-12-12T11:18:38+00:00",
+      "added_at": "2026-12-16T16:27:35+01:00"
+    },
     {
       "id": "2574fb842eff5a8e",
       "title": "AI in QA - Issue #40",
@@ -153,24 +180,6 @@
       "excerpt": "Inter-app functionality requires multiple apps to collaborate to complete a task. Frequent app updates and open-ended interactions make inter-app GUI testing difficult for approaches based on predefined models or historical training data. LLM-based testers also struggle to map…",
       "published_at": "2026-12-02T09:26:30+00:00",
       "added_at": "2026-12-03T08:02:38+01:00"
-    },
-    {
-      "id": "94bc4e2aebdfe20c",
-      "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
-      "url": "https://arxiv.org/abs/2611.41444v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "The development of Large Language Models (LLMs) enables LLM-based GUI testing to interact with graphical user interfaces by understanding GUI screenshots and generating actions, which are widely applied in industry and academia. However, current approaches test each app in…",
-      "published_at": "2026-11-30T15:46:05+00:00",
-      "added_at": "2026-12-01T09:39:31+01:00"
-    },
-    {
-      "id": "896cb868e92eaf7a",
-      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-      "url": "https://arxiv.org/abs/2611.39516v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded…",
-      "published_at": "2026-11-29T10:19:36+00:00",
-      "added_at": "2026-12-01T09:39:31+01:00"
     }
   ]
 }
