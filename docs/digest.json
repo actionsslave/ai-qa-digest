@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-18T11:37:34+01:00",
+  "generated_at": "2026-12-19T11:06:58+01:00",
   "items": [
+    {
+      "id": "912b91809fc240a6",
+      "title": "What agents do when you're not looking",
+      "url": "https://thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
+      "source": "Thoughtworks Insights",
+      "excerpt": "What agents do when you're not looking",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "added_at": "2026-12-19T11:06:58+01:00"
+    },
     {
       "id": "73b9757c020bb8de",
       "title": "v0.0.88",
