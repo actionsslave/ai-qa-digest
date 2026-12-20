@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:06:58+01:00",
+  "generated_at": "2026-12-20T11:12:41+01:00",
   "items": [
     {
       "id": "912b91809fc240a6",
@@ -180,15 +180,6 @@
       "excerpt": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal…",
       "published_at": "2026-12-05T22:28:18+00:00",
       "added_at": "2026-12-06T14:37:15+01:00"
-    },
-    {
-      "id": "76b233050d2dbe71",
-      "title": "Issue #337",
-      "url": "https://softwaretestingweekly.com/issues/337",
-      "source": "Software Testing Weekly",
-      "excerpt": "How the Claude Code Team Verifies Its... Code 🔍",
-      "published_at": "2026-12-01T23:27:35+00:00",
-      "added_at": "2026-12-05T14:27:14+01:00"
     }
   ]
 }
