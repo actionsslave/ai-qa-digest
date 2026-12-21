@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-20T11:12:41+01:00",
+  "generated_at": "2026-12-21T12:55:32+01:00",
   "items": [
+    {
+      "id": "b73f57f13fe3b49c",
+      "title": "AI in QA - Issue #41",
+      "url": "https://aiinqa.com/ai-in-qa-issue-41",
+      "source": "AI in QA",
+      "excerpt": "Verification, testing and checks are still in the spotlight when it comes to shipping software with today's AI tools. Butch's Take on Addy Osmani's \"Testing for coding agents\": make checks agent-friendly, build one real E2E path first, and put the rules in the harness, not just…",
+      "published_at": "2026-12-21T11:30:00+00:00",
+      "added_at": "2026-12-21T12:55:32+01:00"
+    },
+    {
+      "id": "f3763c3010343833",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's…",
+      "published_at": "2026-12-17T23:29:32+00:00",
+      "added_at": "2026-12-21T12:55:32+01:00"
+    },
     {
       "id": "912b91809fc240a6",
       "title": "What agents do when you're not looking",
@@ -171,15 +189,6 @@
       "excerpt": "Ray Myers' Show-Me Method puts agentic adoption on a line: less agentic to 100% agentic. Risk pulls you left, speed pulls you right. You don't pick one setting for the whole org.",
       "published_at": "2026-12-07T11:30:00+00:00",
       "added_at": "2026-12-08T08:04:38+01:00"
-    },
-    {
-      "id": "a538ec5e3dc29bb1",
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "url": "https://roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "source": "Hacker News",
-      "excerpt": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal…",
-      "published_at": "2026-12-05T22:28:18+00:00",
-      "added_at": "2026-12-06T14:37:15+01:00"
     }
   ]
 }
