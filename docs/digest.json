@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-21T12:55:32+01:00",
+  "generated_at": "2026-12-22T12:42:52+01:00",
   "items": [
+    {
+      "id": "1891c588dccfd3ff",
+      "title": "ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles",
+      "url": "https://arxiv.org/abs/2612.35107v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API…",
+      "published_at": "2026-12-21T16:11:46+00:00",
+      "added_at": "2026-12-22T12:42:52+01:00"
+    },
+    {
+      "id": "ebb48c9c1273fef1",
+      "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement",
+      "url": "https://arxiv.org/abs/2612.33596v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Code-refinement workflows can use LLM-generated tests when curated tests are unavailable. When generated code fails such a test, the failing test and its execution output form test-fail feedback for refinement. However, the failure shows only that the generated code and test…",
+      "published_at": "2026-12-20T19:44:58+00:00",
+      "added_at": "2026-12-22T12:42:52+01:00"
+    },
+    {
+      "id": "e5d2466e2ea5f664",
+      "title": "An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.32710v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Multi-agent systems (MAS) built on large language models (LLMs) are increasingly implemented with agentic frameworks. Their failures are hard to localize, and many raise no error at all. Prior studies classify agent framework bugs by root cause and symptom, but none uses the…",
+      "published_at": "2026-12-20T01:30:05+00:00",
+      "added_at": "2026-12-22T12:42:52+01:00"
+    },
+    {
+      "id": "6c6d1389a9d35679",
+      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+      "url": "https://arxiv.org/abs/2612.31933v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs…",
+      "published_at": "2026-12-19T04:20:47+00:00",
+      "added_at": "2026-12-22T12:42:52+01:00"
+    },
     {
       "id": "b73f57f13fe3b49c",
       "title": "AI in QA - Issue #41",
@@ -180,15 +216,6 @@
       "excerpt": "When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untested constant. This is a cost-and-trust study…",
       "published_at": "2026-12-05T02:07:36+00:00",
       "added_at": "2026-12-09T18:59:14+01:00"
-    },
-    {
-      "id": "e97f5a919e21b28d",
-      "title": "AI in QA - Issue #39",
-      "url": "https://aiinqa.com/ai-in-qa-issue-39",
-      "source": "AI in QA",
-      "excerpt": "Ray Myers' Show-Me Method puts agentic adoption on a line: less agentic to 100% agentic. Risk pulls you left, speed pulls you right. You don't pick one setting for the whole org.",
-      "published_at": "2026-12-07T11:30:00+00:00",
-      "added_at": "2026-12-08T08:04:38+01:00"
     }
   ]
 }
