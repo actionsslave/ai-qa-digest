@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-23T12:34:21+01:00",
+  "generated_at": "2026-12-24T12:37:26+01:00",
   "items": [
+    {
+      "id": "a55cb5c5acdcb2ec",
+      "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
+      "url": "https://arxiv.org/abs/2612.38770v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "LLM-based code generators are stochastic, meaning independent runs on the same input can potentially produce different output. This phenomenon is even more evident in agentic-based code generation, where LLM non-determinism is propagated throughout iterative generations…",
+      "published_at": "2026-12-23T10:12:43+00:00",
+      "added_at": "2026-12-24T12:37:26+01:00"
+    },
+    {
+      "id": "bdea8cc7a98a23f8",
+      "title": "ETHOGRAM: Clustering Tool-Use Traces by Executable Behavior",
+      "url": "https://arxiv.org/abs/2612.35583v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Production LLM agents emit large volumes of tool-use traces, most of which repeat a small number of underlying procedures. We present ETHOGRAM, a system that clusters agent traces by their executed behavior, the ordered sequence of tool calls, rather than by the user request…",
+      "published_at": "2026-12-21T17:43:56+00:00",
+      "added_at": "2026-12-24T12:37:26+01:00"
+    },
+    {
+      "id": "52d3500c2332d6db",
+      "title": "VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction",
+      "url": "https://arxiv.org/abs/2612.33162v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Bug-reproducing tests (BRTs) provide executable evidence for localizing, understanding, and validating software defects. Recent large language model (LLM) agents have made substantial progress in generating BRTs directly from natural-language issue reports and source…",
+      "published_at": "2026-12-20T11:37:09+00:00",
+      "added_at": "2026-12-24T12:37:26+01:00"
+    },
     {
       "id": "b380dd1a6217be1e",
       "title": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism",
@@ -216,24 +243,6 @@
       "excerpt": "Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, one pass after a fix is weak evidence. We present a system that diagnoses and repairs failing end-to-end tests in production…",
       "published_at": "2026-12-09T09:02:42+00:00",
       "added_at": "2026-12-11T21:59:20+01:00"
-    },
-    {
-      "id": "5cdc71f4f074817d",
-      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
-      "url": "https://arxiv.org/abs/2612.11350v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown…",
-      "published_at": "2026-12-07T15:54:42+00:00",
-      "added_at": "2026-12-09T18:59:14+01:00"
-    },
-    {
-      "id": "f0b8f0af485d2f45",
-      "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
-      "url": "https://arxiv.org/abs/2612.08485v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untested constant. This is a cost-and-trust study…",
-      "published_at": "2026-12-05T02:07:36+00:00",
-      "added_at": "2026-12-09T18:59:14+01:00"
     }
   ]
 }
