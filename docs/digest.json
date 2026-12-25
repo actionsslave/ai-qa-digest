@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-24T12:37:26+01:00",
+  "generated_at": "2026-12-25T12:36:54+01:00",
   "items": [
+    {
+      "id": "a3d28a0c3974dbf3",
+      "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+      "url": "https://arxiv.org/abs/2612.40769v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which every gate passes is easily read as a run whose conclusions hold. We examine…",
+      "published_at": "2026-12-24T11:02:47+00:00",
+      "added_at": "2026-12-25T12:36:54+01:00"
+    },
+    {
+      "id": "a4bcb22e64592cfe",
+      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.40396v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an…",
+      "published_at": "2026-12-24T06:12:51+00:00",
+      "added_at": "2026-12-25T12:36:54+01:00"
+    },
     {
       "id": "a55cb5c5acdcb2ec",
       "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
