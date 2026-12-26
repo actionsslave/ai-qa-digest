@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-25T12:36:54+01:00",
+  "generated_at": "2026-12-26T12:03:31+01:00",
   "items": [
+    {
+      "id": "f8edebba9a7c8273",
+      "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations",
+      "url": "https://arxiv.org/abs/2612.37939v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "A software specification describes in natural language what a program should do and how it is built, from user scenarios and functional requirements to interfaces and architecture. Checking code against such a document differs from reviewing a pull request. A pull request comes…",
+      "published_at": "2026-12-22T21:16:49+00:00",
+      "added_at": "2026-12-26T12:03:31+01:00"
+    },
+    {
+      "id": "4c230d6407b803c9",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731v2",
+      "source": "arXiv cs.SE",
+      "excerpt": "LLM coding agents can assist in compiler wrong-code testing, where a deterministic C program without undefined behavior prints different outputs at -O0 and -O3. Yet naive CPU offloading exposes a sharp throughput paradox: it cuts token cost substantially and raises candidate…",
+      "published_at": "2026-12-22T18:56:53+00:00",
+      "added_at": "2026-12-26T12:03:31+01:00"
+    },
     {
       "id": "a3d28a0c3974dbf3",
       "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
@@ -216,51 +234,6 @@
       "excerpt": "The nuance behind an aggregated eval score, and where evals go next.",
       "published_at": "2026-12-12T00:00:00+00:00",
       "added_at": "2026-12-14T22:01:13+01:00"
-    },
-    {
-      "id": "5a6683f3fc9bea5e",
-      "title": "The Shelf Life of LLM Findings",
-      "url": "https://arxiv.org/abs/2612.14811v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these…",
-      "published_at": "2026-12-09T11:30:56+00:00",
-      "added_at": "2026-12-12T08:01:34+01:00"
-    },
-    {
-      "id": "f24b83e661dd94e9",
-      "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
-      "url": "https://arxiv.org/abs/2612.15607v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Coding agents driven by large language models (LLMs) sharply reduce the marginal cost of generating software. We report on an industrial project---the delivery of Broker WorkBench, a specialty insurance and reinsurance placement platform for the London market---in which a team…",
-      "published_at": "2026-12-09T02:21:38+00:00",
-      "added_at": "2026-12-12T08:01:34+01:00"
-    },
-    {
-      "id": "55d45f70f56e0960",
-      "title": "v0.0.87",
-      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87",
-      "source": "Playwright MCP Releases",
-      "excerpt": "Highlights 🔎 See what changed after an action — whole-page snapshots in text replies now have revision names such as Snapshot r1 . Action responses also report small changes since the previous revision, or None when nothing changed, alongside the full snapshot. Explicit…",
-      "published_at": "2026-12-10T22:52:22+00:00",
-      "added_at": "2026-12-11T21:59:20+01:00"
-    },
-    {
-      "id": "a79ed26202f0e707",
-      "title": "v1.66.0",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
-      "source": "Playwright Releases",
-      "excerpt": "More control over retries testConfig.retries , testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message. The largest matching count applies, and the latest failed attempt…",
-      "published_at": "2026-12-10T20:33:27+00:00",
-      "added_at": "2026-12-11T21:59:20+01:00"
-    },
-    {
-      "id": "3fa72f2803a60253",
-      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
-      "url": "https://arxiv.org/abs/2612.14604v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, one pass after a fix is weak evidence. We present a system that diagnoses and repairs failing end-to-end tests in production…",
-      "published_at": "2026-12-09T09:02:42+00:00",
-      "added_at": "2026-12-11T21:59:20+01:00"
     }
   ]
 }
