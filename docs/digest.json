@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:03:31+01:00",
+  "generated_at": "2026-12-27T12:13:10+01:00",
   "items": [
+    {
+      "id": "c98127a17945221d",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "source": "Hacker News",
+      "excerpt": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "published_at": "2026-12-26T17:32:50+00:00",
+      "added_at": "2026-12-27T12:13:10+01:00"
+    },
     {
       "id": "f8edebba9a7c8273",
       "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations",
