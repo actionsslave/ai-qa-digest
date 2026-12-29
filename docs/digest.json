@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-28T14:16:57+01:00",
+  "generated_at": "2026-12-29T13:42:02+01:00",
   "items": [
+    {
+      "id": "473ddbeed0e8d270",
+      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "url": "https://arxiv.org/abs/2612.44623v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains…",
+      "published_at": "2026-12-28T10:41:20+00:00",
+      "added_at": "2026-12-29T13:42:02+01:00"
+    },
+    {
+      "id": "fa1e723b3ca60a33",
+      "title": "Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens",
+      "url": "https://arxiv.org/abs/2612.43901v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method: TrustLens audits…",
+      "published_at": "2026-12-27T19:30:38+00:00",
+      "added_at": "2026-12-29T13:42:02+01:00"
+    },
+    {
+      "id": "06de335702909997",
+      "title": "State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation",
+      "url": "https://arxiv.org/abs/2612.42172v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "State-independent integration tests do not rely on persistent state left by prior executions, other tests, or external processes, which makes them more reliable, reproducible, and maintainable. Although managing persistent state is especially important for API integration…",
+      "published_at": "2026-12-25T14:21:13+00:00",
+      "added_at": "2026-12-29T13:42:02+01:00"
+    },
     {
       "id": "c98127a17945221d",
       "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
@@ -225,24 +252,6 @@
       "excerpt": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its…",
       "published_at": "2026-12-12T11:18:38+00:00",
       "added_at": "2026-12-16T16:27:35+01:00"
-    },
-    {
-      "id": "2574fb842eff5a8e",
-      "title": "AI in QA - Issue #40",
-      "url": "https://aiinqa.com/ai-in-qa-issue-40",
-      "source": "AI in QA",
-      "excerpt": "Scripted tests vs AI exploration: Sławomir Radzymiński planted 52 bugs in one app. An 855-test Playwright suite found 22, an AI agent found 20, and only 10 overlapped. Together they found 32. Butch's Take on why you want both, and why knowing your product makes the agent's…",
-      "published_at": "2026-12-14T11:30:00+00:00",
-      "added_at": "2026-12-14T22:01:13+01:00"
-    },
-    {
-      "id": "9aa7ecb1a1afd25e",
-      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-      "url": "https://eugeneyan.com/speaking/neurips-2026",
-      "source": "Eugene Yan",
-      "excerpt": "The nuance behind an aggregated eval score, and where evals go next.",
-      "published_at": "2026-12-12T00:00:00+00:00",
-      "added_at": "2026-12-14T22:01:13+01:00"
     }
   ]
 }
