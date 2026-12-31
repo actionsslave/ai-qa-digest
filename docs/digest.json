@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-30T12:57:34+01:00",
+  "generated_at": "2026-12-31T13:25:49+01:00",
   "items": [
+    {
+      "id": "15d26276a3b5b265",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "url": "https://arxiv.org/abs/2612.47719v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge…",
+      "published_at": "2026-12-30T04:15:13+00:00",
+      "added_at": "2026-12-31T13:25:49+01:00"
+    },
+    {
+      "id": "48be389fd80f5675",
+      "title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
+      "url": "https://arxiv.org/abs/2612.47646v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "A migration agent may report success when PostgreSQL executes the converted code. However, Oracle might yield a different result for the same input data. This article examines how six studies on Oracle-to-PostgreSQL migration used existing evidence to refine code, select…",
+      "published_at": "2026-12-30T03:11:05+00:00",
+      "added_at": "2026-12-31T13:25:49+01:00"
+    },
+    {
+      "id": "4e060a8fa592a71b",
+      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+      "url": "https://arxiv.org/abs/2612.47484v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard with 67), we audit which…",
+      "published_at": "2026-12-27T14:25:50+00:00",
+      "added_at": "2026-12-31T13:25:49+01:00"
+    },
     {
       "id": "ed84b9af9be7cf9a",
       "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
@@ -216,51 +243,6 @@
       "excerpt": "SQL routines implement data retrieval, business logic, and persistent state changes, but unit testing them is labor-intensive because tests must recreate schema context, database state, dependencies, side effects, and execution assumptions. While LLMs show promise for automated…",
       "published_at": "2026-12-15T03:05:12+00:00",
       "added_at": "2026-12-18T11:37:34+01:00"
-    },
-    {
-      "id": "3b206051a6d0b4ae",
-      "title": "The Proof Gap: The State of Test Automation 2027",
-      "url": "https://testguild.com/state-of-test-automation-2027",
-      "source": "TestGuild",
-      "excerpt": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
-      "published_at": "2026-12-16T22:57:52+00:00",
-      "added_at": "2026-12-17T12:01:29+01:00"
-    },
-    {
-      "id": "3c69b20ed7308459",
-      "title": "Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports",
-      "url": "https://arxiv.org/abs/2612.25981v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Detecting functional bugs in mobile applications remains challenging because reliable test oracles are often unavailable. Prior studies have shown that testing commonsense, i.e., behavioral expectations that users naturally take for granted, can provide useful oracle knowledge…",
-      "published_at": "2026-12-16T06:24:59+00:00",
-      "added_at": "2026-12-17T12:01:29+01:00"
-    },
-    {
-      "id": "509eb35d8a6ec027",
-      "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
-      "url": "https://arxiv.org/abs/2612.22161v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Acceptance testing checks whether software behaves as its stakeholders intended and, like any testing, needs an oracle: a trustworthy reference for correct behaviour. For acceptance testing, this oracle is the requirements and design, not the implementation, because the…",
-      "published_at": "2026-12-14T12:51:29+00:00",
-      "added_at": "2026-12-16T16:27:35+01:00"
-    },
-    {
-      "id": "7a8babb7e0bff457",
-      "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
-      "url": "https://arxiv.org/abs/2612.21269v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Reference-free large language model (LLM) judges assess code correctness without execution, test suites, or reference implementations. However, their reliance on interpreting candidate programs makes them susceptible to overlooking subtle functional defects. Inspired by…",
-      "published_at": "2026-12-14T00:26:39+00:00",
-      "added_at": "2026-12-16T16:27:35+01:00"
-    },
-    {
-      "id": "d2bfa6853b99c2df",
-      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
-      "url": "https://arxiv.org/abs/2612.19864v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its…",
-      "published_at": "2026-12-12T11:18:38+00:00",
-      "added_at": "2026-12-16T16:27:35+01:00"
     }
   ]
 }
