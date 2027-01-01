@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-31T13:25:49+01:00",
+  "generated_at": "2027-01-01T13:54:20+01:00",
   "items": [
+    {
+      "id": "3305f20523ef15e0",
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "url": "https://arxiv.org/abs/2612.51150v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate…",
+      "published_at": "2026-12-31T18:51:02+00:00",
+      "added_at": "2027-01-01T13:54:20+01:00"
+    },
+    {
+      "id": "9a6ffdaf4ff0df79",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.46899v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its…",
+      "published_at": "2026-12-29T16:31:57+00:00",
+      "added_at": "2027-01-01T13:54:20+01:00"
+    },
     {
       "id": "15d26276a3b5b265",
       "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
@@ -216,33 +234,6 @@
       "excerpt": "What agents do when you're not looking",
       "published_at": "2026-12-15T00:00:00+00:00",
       "added_at": "2026-12-19T11:06:58+01:00"
-    },
-    {
-      "id": "73b9757c020bb8de",
-      "title": "v0.0.88",
-      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
-      "source": "Playwright MCP Releases",
-      "excerpt": "Highlights This patch focuses on session isolation and reliability. There are no new MCP tools or options. 🐛 Fixes fix(mcp): preserve isolated context during crash recovery — after a tab crashes, its replacement stays in the same named isolated context rather than switching…",
-      "published_at": "2026-12-17T23:28:40+00:00",
-      "added_at": "2026-12-18T11:37:34+01:00"
-    },
-    {
-      "id": "259b49d0f833a9c1",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "source": "Hamel Husain",
-      "excerpt": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is…",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "added_at": "2026-12-18T11:37:34+01:00"
-    },
-    {
-      "id": "f2e1ae69fb640ed6",
-      "title": "Studying and Benchmarking Automated Test Generation for SQL",
-      "url": "https://arxiv.org/abs/2612.23632v1",
-      "source": "arXiv cs.SE",
-      "excerpt": "SQL routines implement data retrieval, business logic, and persistent state changes, but unit testing them is labor-intensive because tests must recreate schema context, database state, dependencies, side effects, and execution assumptions. While LLMs show promise for automated…",
-      "published_at": "2026-12-15T03:05:12+00:00",
-      "added_at": "2026-12-18T11:37:34+01:00"
     }
   ]
 }
