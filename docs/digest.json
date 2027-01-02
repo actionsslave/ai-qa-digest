@@ -1,6 +1,33 @@
 {
-  "generated_at": "2027-01-01T13:54:20+01:00",
+  "generated_at": "2027-01-02T12:34:28+01:00",
   "items": [
+    {
+      "id": "a24657f85deadf58",
+      "title": "LensGuard: A Python tool for testing automated image evaluators against human judgements",
+      "url": "https://arxiv.org/abs/2612.50330v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Automated evaluators, from image metrics to LLM judges, score generated and processed images in place of human reviewers, yet their agreement with human judgement varies across tasks. In some studies, researchers use human verdicts to set score thresholds manually, and repeat…",
+      "published_at": "2026-12-31T12:02:31+00:00",
+      "added_at": "2027-01-02T12:34:28+01:00"
+    },
+    {
+      "id": "90e6035d2f64da6f",
+      "title": "How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain",
+      "url": "https://testguild.com/podcast/a618-naresh",
+      "source": "TestGuild",
+      "excerpt": "About This Episode: Does adding a harness always make AI coding agents better? Not always, says Naresh Jain of Specmatic, […]",
+      "published_at": "2026-12-30T06:53:27+00:00",
+      "added_at": "2027-01-02T12:34:28+01:00"
+    },
+    {
+      "id": "412a745a7aaf50f0",
+      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+      "url": "https://arxiv.org/abs/2612.46545v1",
+      "source": "arXiv cs.SE",
+      "excerpt": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however…",
+      "published_at": "2026-12-29T13:09:14+00:00",
+      "added_at": "2027-01-02T12:34:28+01:00"
+    },
     {
       "id": "3305f20523ef15e0",
       "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
@@ -225,15 +252,6 @@
       "excerpt": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's…",
       "published_at": "2026-12-17T23:29:32+00:00",
       "added_at": "2026-12-21T12:55:32+01:00"
-    },
-    {
-      "id": "912b91809fc240a6",
-      "title": "What agents do when you're not looking",
-      "url": "https://thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
-      "source": "Thoughtworks Insights",
-      "excerpt": "What agents do when you're not looking",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "added_at": "2026-12-19T11:06:58+01:00"
     }
   ]
 }
